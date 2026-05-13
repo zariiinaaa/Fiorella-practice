@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usert\\Fiorella\\Fiorella\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|c:\\users\\usert\\fiorella\\fiorella\\fiorella\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|solutionrelative:fiorella\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|c:\\users\\usert\\fiorella\\fiorella\\fiorella\\services\\\u0130nterfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|solutionrelative:fiorella\\services\\\u0130nterfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|c:\\users\\usert\\fiorella\\fiorella\\fiorella\\viewmodels\\category\\categoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|solutionrelative:fiorella\\viewmodels\\category\\categoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Services\\\u0130nterfaces\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Fiorella\\Services\\\u0130nterfaces\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Services\\\u0130nterfaces\\ICategoryService.cs",
+              "RelativeToolTip": "Fiorella\\Services\\\u0130nterfaces\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T14:58:00.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryVM.cs",
+              "DocumentMoniker": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\ViewModels\\Category\\CategoryVM.cs",
+              "RelativeDocumentMoniker": "Fiorella\\ViewModels\\Category\\CategoryVM.cs",
+              "ToolTip": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\ViewModels\\Category\\CategoryVM.cs",
+              "RelativeToolTip": "Fiorella\\ViewModels\\Category\\CategoryVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T14:57:53.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Fiorella\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Fiorella\\Services\\CategoryService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowB4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T14:55:46.312Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

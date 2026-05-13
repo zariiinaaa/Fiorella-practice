@@ -1,0 +1,37 @@
+﻿@using Fiorella.ViewModels.Category
+@model IEnumerable<CategoryVM>
+
+<main>
+    <div class="container">
+        <a asp-action="Create" class="btn btn-success">
+            Create
+        </a>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th scope="col">Name</th>
+                    <th scope="col">Operations</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.Name</td>
+
+                        <td>
+                            <a class="btn btn-warning">Edit</a>
+                            <a class="btn btn-info">Detail</a>
+                            <form asp-action="Delete" asp-route-id="@item.Id" method="post" style="display:inline-block">
+                                <button type="submit" class="btn btn-danger">
+                                    Delete
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</main>

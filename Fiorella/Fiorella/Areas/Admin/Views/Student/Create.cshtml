@@ -1,0 +1,69 @@
+﻿@model StudentCreateVM
+@{
+    ViewData["Title"] = "Create";
+}
+
+<main>
+    <div class="container">
+        <form asp-action="Create" method="post">
+            <div class="mb-3">
+                <label for="exampleInputEmail1" asp-for="Name" class="form-label">Enter Name</label>
+                <input type="text" class="form-control" id="exampleInputEmail1" asp-for="Name">
+                <span asp-validation-for="Name" class="text-danger"></span>
+        
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" asp-for="Surname" class="form-label">Enter Surnmae</label>
+                <input type="text" class="form-control" id="exampleInputEmail1" asp-for="Surname">
+                <span asp-validation-for="Surname" class="text-danger"></span>
+        
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" asp-for="Age" class="form-label">Enter age</label>
+                <input type="text" class="form-control" id="exampleInputEmail1" asp-for="Age">
+                <span asp-validation-for="Age" class="text-danger"></span>
+        
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" asp-for="Email" class="form-label">Enter Email</label>
+                <input type="text" class="form-control" id="exampleInputEmail1" asp-for="Email">
+                <span asp-validation-for="Email" class="text-danger"></span>
+        
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" asp-for="Adress" class="form-label">Enter Adress</label>
+                <input type="text" class="form-control" id="exampleInputEmail1" asp-for="Adress">
+                <span asp-validation-for="Adress" class="text-danger"></span>
+        
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" asp-for="Group" class="form-label">Enter Group</label>
+                <input type="text" class="form-control" id="exampleInputEmail1" asp-for="Group">
+                <span asp-validation-for="Group" class="text-danger"></span>
+        
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" asp-for="Phone" class="form-label">Enter phone</label>
+                <input type="text" class="form-control" id="exampleInputEmail1" asp-for="Phone">
+                <span asp-validation-for="Phone" class="text-danger"></span>
+        
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" asp-for="Grade" class="form-label">Enter Grade</label>
+                <input type="text" class="form-control" id="exampleInputEmail1" asp-for="Grade">
+                <span asp-validation-for="Grade" class="text-danger"></span>
+        
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" asp-for="Faculty" class="form-label">Enter Faculty</label>
+                <input type="text" class="form-control" id="exampleInputEmail1" asp-for="Faculty">
+                <span asp-validation-for="Faculty" class="text-danger"></span>
+        
+            </div>
+
+            <button type="submit" class="btn btn-success">Create</button>
+        </form>
+    </div>
+
+</main>
+

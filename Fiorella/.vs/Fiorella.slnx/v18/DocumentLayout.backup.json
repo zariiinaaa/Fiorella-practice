@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\asus\\OneDrive\\Desktop\\FiorellaMVC\\Fiorella\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|c:\\users\\asus\\onedrive\\desktop\\fiorellamvc\\fiorella\\fiorella\\areas\\admin\\views\\student\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|solutionrelative:fiorella\\areas\\admin\\views\\student\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|c:\\users\\asus\\onedrive\\desktop\\fiorellamvc\\fiorella\\fiorella\\areas\\admin\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|solutionrelative:fiorella\\areas\\admin\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\FiorellaMVC\\Fiorella\\Fiorella\\Areas\\Admin\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "Fiorella\\Areas\\Admin\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\FiorellaMVC\\Fiorella\\Fiorella\\Areas\\Admin\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "Fiorella\\Areas\\Admin\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T00:50:10.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\FiorellaMVC\\Fiorella\\Fiorella\\Areas\\Admin\\Views\\Student\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Fiorella\\Areas\\Admin\\Views\\Student\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\FiorellaMVC\\Fiorella\\Fiorella\\Areas\\Admin\\Views\\Student\\Detail.cshtml",
+              "RelativeToolTip": "Fiorella\\Areas\\Admin\\Views\\Student\\Detail.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T00:49:03.922Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

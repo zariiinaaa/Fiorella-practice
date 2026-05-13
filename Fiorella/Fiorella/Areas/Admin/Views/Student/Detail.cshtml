@@ -1,0 +1,77 @@
+@model StudentDetailVM
+@{
+    ViewData["Title"] = "Student Detail";
+}
+
+<main>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="card mt-4 shadow-sm border-0">
+                    <div class="card-body p-5">
+                        <!-- Header: name and meta -->
+                        <div class="mb-4 d-flex justify-content-between align-items-start">
+                            <div>
+                                <h2 class="fw-bold mb-1">@Model.Name @Model.Surname</h2>
+                                <p class="text-muted mb-0">@Model.Faculty @if(!string.IsNullOrEmpty(Model.Group)) { <span>&nbsp;•&nbsp; Group: <strong>@Model.Group</strong></span> }</p>
+                                <p class="text-muted">Age: <strong>@Model.Age</strong> &nbsp; • &nbsp; Phone: <strong>@Model.Phone</strong></p>
+                            </div>
+                            <div class="text-end">
+                                <a asp-action="Index" class="btn btn-outline-secondary mb-2">Back</a>
+                                <br />
+                                <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning mt-2">Edit</a>
+                            </div>
+                        </div>
+
+                        <!-- Large info blocks: each field uses a spacious card-like box -->
+                        <div class="mb-3">
+                            <label class="form-label text-muted">Email</label>
+                            <div class="p-4 bg-white border rounded shadow-sm" style="min-height:66px;">
+                                <a href="mailto:@Model.Email" class="fw-semibold fs-5 text-decoration-none">@Model.Email</a>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label text-muted">Address</label>
+                            <div class="p-4 bg-white border rounded shadow-sm" style="min-height:90px; white-space:pre-wrap;">@Model.Adress</div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label text-muted">Faculty</label>
+                                <div class="p-4 bg-white border rounded shadow-sm fs-5">@Model.Faculty</div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label text-muted">Group</label>
+                                <div class="p-4 bg-white border rounded shadow-sm fs-5">@Model.Group</div>
+                            </div>
+                        </div>
+
+                        <div class="row align-items-center mt-2">
+                            <div class="col-md-8 mb-3">
+                                <label class="form-label text-muted">Grade</label>
+                                <div class="p-3 bg-white border rounded shadow-sm d-flex align-items-center justify-content-between">
+                                    <div class="fs-4 fw-bold">@Model.Grade</div>
+                                    @{ var gradePercent = (int)Model.Grade; if (gradePercent < 0) gradePercent = 0; if (gradePercent > 100) gradePercent = 100; }
+                                    <div class="w-75 ms-3">
+                                        <div class="progress" style="height:16px;">
+                                            <div class="progress-bar bg-success" role="progressbar" style="width: @gradePercent%" aria-valuenow="@gradePercent" aria-valuemin="0" aria-valuemax="100"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <label class="form-label text-muted">Phone</label>
+                                <div class="p-4 bg-white border rounded shadow-sm fs-5">@Model.Phone</div>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 text-end text-muted">
+                            <small>Student ID: <strong>@Model.Id</strong></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>

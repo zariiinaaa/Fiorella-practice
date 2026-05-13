@@ -1,0 +1,200 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usert\\Fiorella\\Fiorella\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|c:\\users\\usert\\fiorella\\fiorella\\fiorella\\areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|solutionrelative:fiorella\\areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|c:\\users\\usert\\fiorella\\fiorella\\fiorella\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|solutionrelative:fiorella\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|c:\\users\\usert\\fiorella\\fiorella\\fiorella\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|solutionrelative:fiorella\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|c:\\users\\usert\\fiorella\\fiorella\\fiorella\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|solutionrelative:fiorella\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|c:\\users\\usert\\fiorella\\fiorella\\fiorella\\viewmodels\\category\\categoryuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|solutionrelative:fiorella\\viewmodels\\category\\categoryuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|c:\\users\\usert\\fiorella\\fiorella\\fiorella\\views\\shared\\components\\products\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|solutionrelative:fiorella\\views\\shared\\components\\products\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|c:\\users\\usert\\fiorella\\fiorella\\fiorella\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|solutionrelative:fiorella\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|c:\\users\\usert\\fiorella\\fiorella\\fiorella\\services\\\u0130nterfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|solutionrelative:fiorella\\services\\\u0130nterfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|c:\\users\\usert\\fiorella\\fiorella\\fiorella\\viewmodels\\category\\categoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|solutionrelative:fiorella\\viewmodels\\category\\categoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|c:\\users\\usert\\fiorella\\fiorella\\fiorella\\viewmodels\\category\\categorycreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|solutionrelative:fiorella\\viewmodels\\category\\categorycreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|c:\\users\\usert\\fiorella\\fiorella\\fiorella\\viewcomponents\\productsviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A6B37D-83CA-758C-0884-213B80398B93}|Fiorella\\Fiorella.csproj|solutionrelative:fiorella\\viewcomponents\\productsviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "Fiorella\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Areas\\Admin\\Views\\Category\\Create.cshtml*",
+              "RelativeToolTip": "Fiorella\\Areas\\Admin\\Views\\Category\\Create.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T14:38:40.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Fiorella\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Fiorella\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T14:29:48.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Fiorella\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Fiorella\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA4wB8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T14:28:42.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoryCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\ViewModels\\Category\\CategoryCreateVM.cs",
+              "RelativeDocumentMoniker": "Fiorella\\ViewModels\\Category\\CategoryCreateVM.cs",
+              "ToolTip": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\ViewModels\\Category\\CategoryCreateVM.cs",
+              "RelativeToolTip": "Fiorella\\ViewModels\\Category\\CategoryCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T14:20:43.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Fiorella\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Fiorella\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T14:06:58.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Views\\Shared\\Components\\Products\\Default.cshtml",
+              "RelativeDocumentMoniker": "Fiorella\\Views\\Shared\\Components\\Products\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Views\\Shared\\Components\\Products\\Default.cshtml",
+              "RelativeToolTip": "Fiorella\\Views\\Shared\\Components\\Products\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T14:03:53.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductsViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\ViewComponents\\ProductsViewComponent.cs",
+              "RelativeDocumentMoniker": "Fiorella\\ViewComponents\\ProductsViewComponent.cs",
+              "ToolTip": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\ViewComponents\\ProductsViewComponent.cs",
+              "RelativeToolTip": "Fiorella\\ViewComponents\\ProductsViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T14:03:03.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Fiorella\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Fiorella\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T13:54:05.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Services\\\u0130nterfaces\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Fiorella\\Services\\\u0130nterfaces\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\Services\\\u0130nterfaces\\ICategoryService.cs",
+              "RelativeToolTip": "Fiorella\\Services\\\u0130nterfaces\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T13:54:03.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CategoryVM.cs",
+              "DocumentMoniker": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\ViewModels\\Category\\CategoryVM.cs",
+              "RelativeDocumentMoniker": "Fiorella\\ViewModels\\Category\\CategoryVM.cs",
+              "ToolTip": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\ViewModels\\Category\\CategoryVM.cs",
+              "RelativeToolTip": "Fiorella\\ViewModels\\Category\\CategoryVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T13:52:07.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoryUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\ViewModels\\Category\\CategoryUIVM.cs",
+              "RelativeDocumentMoniker": "Fiorella\\ViewModels\\Category\\CategoryUIVM.cs",
+              "ToolTip": "C:\\Users\\Usert\\Fiorella\\Fiorella\\Fiorella\\ViewModels\\Category\\CategoryUIVM.cs",
+              "RelativeToolTip": "Fiorella\\ViewModels\\Category\\CategoryUIVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T13:51:53.323Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
